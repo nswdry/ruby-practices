@@ -27,7 +27,7 @@ class LongFormat
   end
 
   def max_width(&)
-    @entries.map(&).map { |value| value.to_s.length }.max
+    @entries.map(&).map(&:to_s).map(&:length).max
   end
 
   def format_line(entry, widths)
