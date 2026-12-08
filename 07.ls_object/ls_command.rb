@@ -13,8 +13,8 @@ class LsCommand
 
   def run
     entries = file_names.map { |name| FileEntry.new(name) }
-    formatter = @long ? LongFormat.new(entries) : ShortFormat.new(entries)
-    formatter.output
+    formatter = @long ? LongFormat : ShortFormat
+    formatter.new(entries).output
   end
 
   private
