@@ -2,7 +2,7 @@
 
 require 'date'
 
-class LongFormatter
+class LongFormat
   def initialize(entries)
     @entries = entries
   end

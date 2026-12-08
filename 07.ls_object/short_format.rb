@@ -2,7 +2,7 @@
 
 require 'io/console'
 
-class ShortFormatter
+class ShortFormat
   MAX_COLUMNS = 3
 
   def initialize(entries)
