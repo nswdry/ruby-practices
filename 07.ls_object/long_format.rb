@@ -3,6 +3,8 @@
 require 'date'
 
 class LongFormat
+  RECENT_MONTHS = 6
+
   def initialize(entries)
     @entries = entries
   end
@@ -35,7 +37,7 @@ class LongFormat
   end
 
   def format_mtime(mtime)
-    recent = mtime.to_date >= Date.today << 6
+    recent = mtime.to_date >= Date.today << RECENT_MONTHS
     mtime.strftime(recent ? '%b %_d %H:%M' : '%b %_d %Y')
   end
 end
